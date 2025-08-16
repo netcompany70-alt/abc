@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<lab name="OSPF" version="1" scripttimeout="300" password="" author="1" countdown="60" darkmode="1" mode3d="" nogrid="" joinable="2" joinable_emails="1" openable="2" openable_emails="1" editable="2" editable_emails="1" multi_config_active="">
+  <topology>
+    <nodes>
+      <node id="1" type="iol" template="iol" config="1" config_script="embedded" config_data="" multi_config="W10=" delay="0" icon="Router.png" image="i86bi_LinuxL3-AdvEnterpriseK9-M2_157_3_May_2018.bin" left="543" name="R1" top="93" size="0" console="" ethernet="1" nvram="1024" ram="1024" serial="0" idlepc="0x0" cpu="0" cpulimit="1">
+        <interface id="0" name="e0/0" type="ethernet" network_id="5" style="" linkstyle="" color="" label="" linkcfg="" labelpos="" srcpos="" dstpos="" width="" fontsize="" delay="" jitter="" bandwidth="" loss=""/>
+        <interface id="16" name="e0/1" type="ethernet" network_id="6" style="" linkstyle="StateMachine" color="#0066aa" label="" linkcfg="{}" labelpos="{}" srcpos="{&quot;x&quot;:-39,&quot;y&quot;:-2}" dstpos="{&quot;x&quot;:7,&quot;y&quot;:30}" width="0" fontsize="" delay="" jitter="" bandwidth="" loss=""/>
+        <interface id="32" name="e0/2" type="ethernet" network_id="8" style="" linkstyle="Straight" color="#0066aa" label="" linkcfg="{}" labelpos="{}" srcpos="{}" dstpos="{}" width="0" fontsize="" delay="" jitter="" bandwidth="" loss=""/>
+      </node>
+      <node id="2" type="iol" template="iol" config="1" config_script="embedded" config_data="" multi_config="W10=" delay="0" icon="Router.png" image="i86bi_LinuxL3-AdvEnterpriseK9-M2_157_3_May_2018.bin" left="864" name="R2" top="105" size="0" console="" ethernet="1" nvram="1024" ram="1024" serial="0" idlepc="0x0" cpu="0" cpulimit="1">
+        <interface id="0" name="e0/0" type="ethernet" network_id="5" style="" linkstyle="" color="" label="" linkcfg="" labelpos="" srcpos="" dstpos="" width="" fontsize="" delay="" jitter="" bandwidth="" loss=""/>
+        <interface id="16" name="e0/1" type="ethernet" network_id="7" style="" linkstyle="Bezier" color="#0066aa" label="" linkcfg="{}" labelpos="{}" srcpos="{}" dstpos="{}" width="0" fontsize="" delay="" jitter="" bandwidth="" loss=""/>
+        <interface id="32" name="e0/2" type="ethernet" network_id="9" style="" linkstyle="Straight" color="#0066aa" label="" linkcfg="{}" labelpos="{}" srcpos="{}" dstpos="{}" width="0" fontsize="" delay="" jitter="" bandwidth="" loss=""/>
+      </node>
+      <node id="3" type="iol" template="iol" config="1" config_script="embedded" config_data="" multi_config="W10=" delay="0" icon="Router.png" image="i86bi_LinuxL3-AdvEnterpriseK9-M2_157_3_May_2018.bin" left="711" name="R3" top="465" size="0" console="" ethernet="1" nvram="1024" ram="1024" serial="0" idlepc="0x0" cpu="0" cpulimit="1">
+        <interface id="0" name="e0/0" type="ethernet" network_id="1" style="" linkstyle="" color="" label="" linkcfg="" labelpos="" srcpos="" dstpos="" width="" fontsize="" delay="" jitter="" bandwidth="" loss=""/>
+        <interface id="16" name="e0/1" type="ethernet" network_id="4" style="" linkstyle="" color="" label="" linkcfg="" labelpos="" srcpos="" dstpos="" width="" fontsize="" delay="" jitter="" bandwidth="" loss=""/>
+      </node>
+      <node id="4" type="iol" template="iol" config="1" config_script="embedded" config_data="" multi_config="W10=" delay="0" icon="Router.png" image="i86bi_LinuxL3-AdvEnterpriseK9-M2_157_3_May_2018.bin" left="351" name="R4" top="417" size="0" console="" ethernet="1" nvram="1024" ram="1024" serial="0" idlepc="0x0" cpu="0" cpulimit="1">
+        <interface id="0" name="e0/0" type="ethernet" network_id="2" style="" linkstyle="" color="" label="" linkcfg="" labelpos="" srcpos="" dstpos="" width="" fontsize="" delay="" jitter="" bandwidth="" loss=""/>
+        <interface id="16" name="e0/1" type="ethernet" network_id="8" style="" linkstyle="Straight" color="#0066aa" label="" linkcfg="{}" labelpos="{}" srcpos="{}" dstpos="{}" width="0" fontsize="" delay="" jitter="" bandwidth="" loss=""/>
+      </node>
+      <node id="5" type="iol" template="iol" config="1" config_script="embedded" config_data="" multi_config="W10=" delay="0" icon="Router.png" image="i86bi_LinuxL3-AdvEnterpriseK9-M2_157_3_May_2018.bin" left="1059" name="R5" top="414" size="0" console="" ethernet="1" nvram="1024" ram="1024" serial="0" idlepc="0x0" cpu="0" cpulimit="1">
+        <interface id="0" name="e0/0" type="ethernet" network_id="3" style="" linkstyle="" color="" label="" linkcfg="" labelpos="" srcpos="" dstpos="" width="" fontsize="" delay="" jitter="" bandwidth="" loss=""/>
+        <interface id="16" name="e0/1" type="ethernet" network_id="9" style="" linkstyle="Straight" color="#0066aa" label="" linkcfg="{}" labelpos="{}" srcpos="{}" dstpos="{}" width="0" fontsize="" delay="" jitter="" bandwidth="" loss=""/>
+      </node>
+      <node id="6" type="iol" template="iol" config="1" config_script="embedded" config_data="" multi_config="W10=" delay="0" icon="Router.png" image="i86bi_LinuxL3-AdvEnterpriseK9-M2_157_3_May_2018.bin" left="708" name="R6" top="294" size="0" console="" ethernet="1" nvram="1024" ram="1024" serial="0" idlepc="0x0" cpu="0" cpulimit="1">
+        <interface id="0" name="e0/0" type="ethernet" network_id="4" style="" linkstyle="" color="" label="" linkcfg="" labelpos="" srcpos="" dstpos="" width="" fontsize="" delay="" jitter="" bandwidth="" loss=""/>
+        <interface id="16" name="e0/1" type="ethernet" network_id="6" style="" linkstyle="StateMachine" color="#0066aa" label="" linkcfg="{}" labelpos="{}" srcpos="{&quot;x&quot;:-39,&quot;y&quot;:-2}" dstpos="{&quot;x&quot;:7,&quot;y&quot;:30}" width="0" fontsize="" delay="" jitter="" bandwidth="" loss=""/>
+        <interface id="32" name="e0/2" type="ethernet" network_id="7" style="" linkstyle="Bezier" color="#0066aa" label="" linkcfg="{}" labelpos="{}" srcpos="{}" dstpos="{}" width="0" fontsize="" delay="" jitter="" bandwidth="" loss=""/>
+        <interface id="48" name="e0/3" type="ethernet" network_id="10" style="" linkstyle="" color="" label="" linkcfg="" labelpos="" srcpos="" dstpos="" width="" fontsize="" delay="" jitter="" bandwidth="" loss=""/>
+      </node>
+      <node id="7" type="vpcs" template="vpcs" config="1" config_script="embedded" config_data="" multi_config="W10=" delay="0" icon="Desktop.png" image="" left="129" name="VPC7" top="411" size="0" console="" ethernet="1" nvram="0" ram="128" serial="0" idlepc="0x0" cpu="0" cpulimit="1">
+        <interface id="0" name="eth0" type="ethernet" network_id="2" style="" linkstyle="" color="" label="" linkcfg="" labelpos="" srcpos="" dstpos="" width="" fontsize="" delay="" jitter="" bandwidth="" loss=""/>
+      </node>
+      <node id="8" type="vpcs" template="vpcs" config="1" config_script="embedded" config_data="" multi_config="W10=" delay="0" icon="Desktop.png" image="" left="717" name="VPC8" top="657" size="0" console="" ethernet="1" nvram="0" ram="128" serial="0" idlepc="0x0" cpu="0" cpulimit="1">
+        <interface id="0" name="eth0" type="ethernet" network_id="1" style="" linkstyle="" color="" label="" linkcfg="" labelpos="" srcpos="" dstpos="" width="" fontsize="" delay="" jitter="" bandwidth="" loss=""/>
+      </node>
+      <node id="9" type="vpcs" template="vpcs" config="1" config_script="embedded" config_data="" multi_config="W10=" delay="0" icon="Desktop.png" image="" left="1362" name="VPC9" top="411" size="0" console="" ethernet="1" nvram="0" ram="128" serial="0" idlepc="0x0" cpu="0" cpulimit="1">
+        <interface id="0" name="eth0" type="ethernet" network_id="3" style="" linkstyle="" color="" label="" linkcfg="" labelpos="" srcpos="" dstpos="" width="" fontsize="" delay="" jitter="" bandwidth="" loss=""/>
+      </node>
+    </nodes>
+    <networks>
+      <network id="1" type="bridge" name="VPC8iface_0" left="0" top="0" visibility="0" icon="lan.png" size=""/>
+      <network id="2" type="bridge" name="VPC7iface_0" left="0" top="0" visibility="0" icon="lan.png" size=""/>
+      <network id="3" type="bridge" name="VPC9iface_0" left="0" top="0" visibility="0" icon="lan.png" size=""/>
+      <network id="4" type="bridge" name="R6iface_0" left="0" top="0" visibility="0" icon="lan.png" size=""/>
+      <network id="5" type="bridge" name="R1iface_0" left="0" top="0" visibility="0" icon="lan.png" size=""/>
+      <network id="6" type="bridge" name="R1iface_16" left="0" top="0" visibility="0" icon="lan.png" size=""/>
+      <network id="7" type="bridge" name="R2iface_16" left="0" top="0" visibility="0" icon="lan.png" size=""/>
+      <network id="8" type="bridge" name="R1iface_32" left="0" top="0" visibility="0" icon="lan.png" size=""/>
+      <network id="9" type="bridge" name="R2iface_32" left="0" top="0" visibility="0" icon="lan.png" size=""/>
+      <network id="10" type="bridge" name="ISP" left="963" top="444" visibility="1" icon="Cloud.png" size=""/>
+    </networks>
+  </topology>
+  <objects>
+    <textobjects>
+      <textobject id="1" name="txt 15" type="text">
+        <data>JTNDZGl2JTIwaWQlM0QlMjJjdXN0b21UZXh0MSUyMiUyMGNsYXNzJTNEJTIyY3VzdG9tU2hhcGUlMjBjdXN0b21UZXh0JTIwY29udGV4dC1tZW51JTIwY2stY29udGVudCUyMGp0ay1kcmFnZ2FibGUlMjB1aS1zZWxlY3RlZSUyMGRyYWdzdG9wcGVkJTIyJTIwZGF0YS1wYXRoJTNEJTIyMSUyMiUyMHN0eWxlJTNEJTIycG9zaXRpb24lM0ElMjBhYnNvbHV0ZSUzQiUyMGRpc3BsYXklM0ElMjBibG9jayUzQiUyMHRvcCUzQSUyMDE1M3B4JTNCJTIwbGVmdCUzQSUyMDcwMnB4JTNCJTIwd2lkdGglM0ElMjAzMDBweCUzQiUyMGhlaWdodCUzQSUyMDEwMHB4JTNCJTIwY3Vyc29yJTNBJTIwbW92ZSUzQiUyMHotaW5kZXglM0ElMjAxMDAxJTNCJTIyJTNFJTNDcCUyMHBvc2l0aW9uYWJsZSUzRCUyMnRydWUlMjIlM0UlM0NzcGFuJTIwc3R5bGUlM0QlMjJjb2xvciUzQXJnYmEoMCUyQyUyMDIxOSUyQyUyMDI1NSUyQyUyMDEpJTNCJTIyJTNFQXJlYSUyMDAlM0MlMkZzcGFuJTNFJTNDJTJGcCUzRSUzQyUyRmRpdiUzRQ==</data>
+      </textobject>
+      <textobject id="2" name="txt 16" type="text">
+        <data>JTNDZGl2JTIwaWQlM0QlMjJjdXN0b21UZXh0MiUyMiUyMGNsYXNzJTNEJTIyY3VzdG9tU2hhcGUlMjBjdXN0b21UZXh0JTIwY29udGV4dC1tZW51JTIwY2stY29udGVudCUyMGp0ay1kcmFnZ2FibGUlMjB1aS1zZWxlY3RlZSUyMGRyYWdzdG9wcGVkJTIyJTIwZGF0YS1wYXRoJTNEJTIyMiUyMiUyMHN0eWxlJTNEJTIycG9zaXRpb24lM0ElMjBhYnNvbHV0ZSUzQiUyMGRpc3BsYXklM0ElMjBibG9jayUzQiUyMHRvcCUzQSUyMDI5MXB4JTNCJTIwbGVmdCUzQSUyMDMzOXB4JTNCJTIwd2lkdGglM0ElMjA4NnB4JTNCJTIwaGVpZ2h0JTNBJTIwNDFweCUzQiUyMGN1cnNvciUzQSUyMG1vdmUlM0IlMjB6LWluZGV4JTNBJTIwMTAwMSUzQiUyMiUzRSUzQ3AlMjBwb3NpdGlvbmFibGUlM0QlMjJ0cnVlJTIyJTNFQSUzQ3NwYW4lMjBzdHlsZSUzRCUyMmJhY2tncm91bmQtY29sb3IlM0FyZ2JhKDQlMkMxNjklMkMyNTElMkMxKSUzQiUyMiUzRUFyZWElMjAxJTNDJTJGc3BhbiUzRSUzQyUyRnAlM0UlM0MlMkZkaXYlM0U=</data>
+      </textobject>
+      <textobject id="3" name="txt 17" type="text">
+        <data>JTNDZGl2JTIwaWQlM0QlMjJjdXN0b21UZXh0MyUyMiUyMGNsYXNzJTNEJTIyY3VzdG9tU2hhcGUlMjBjdXN0b21UZXh0JTIwY29udGV4dC1tZW51JTIwY2stY29udGVudCUyMGp0ay1kcmFnZ2FibGUlMjB1aS1zZWxlY3RlZSUyMGRyYWdzdG9wcGVkJTIyJTIwZGF0YS1wYXRoJTNEJTIyMyUyMiUyMHN0eWxlJTNEJTIycG9zaXRpb24lM0ElMjBhYnNvbHV0ZSUzQiUyMGRpc3BsYXklM0ElMjBibG9jayUzQiUyMHRvcCUzQSUyMDQxMXB4JTNCJTIwbGVmdCUzQSUyMDc2NXB4JTNCJTIwd2lkdGglM0ElMjA3M3B4JTNCJTIwaGVpZ2h0JTNBJTIwNDBweCUzQiUyMGN1cnNvciUzQSUyMG1vdmUlM0IlMjB6LWluZGV4JTNBJTIwMTAwMSUzQiUyMiUzRSUzQ3AlMjBwb3NpdGlvbmFibGUlM0QlMjJ0cnVlJTIyJTNFJTNDc3BhbiUyMHN0eWxlJTNEJTIyY29sb3IlM0FyZ2JhKDMzJTJDMjAzJTJDMjMxJTJDMSklM0IlMjIlM0VBcmVhJTIwMiUzQyUyRnNwYW4lM0UlM0MlMkZwJTNFJTNDJTJGZGl2JTNF</data>
+      </textobject>
+      <textobject id="4" name="txt 18" type="text">
+        <data>JTNDZGl2JTIwaWQlM0QlMjJjdXN0b21UZXh0NCUyMiUyMGNsYXNzJTNEJTIyY3VzdG9tU2hhcGUlMjBjdXN0b21UZXh0JTIwY29udGV4dC1tZW51JTIwY2stY29udGVudCUyMGp0ay1kcmFnZ2FibGUlMjB1aS1zZWxlY3RlZSUyMGRyYWdzdG9wcGVkJTIyJTIwZGF0YS1wYXRoJTNEJTIyNCUyMiUyMHN0eWxlJTNEJTIycG9zaXRpb24lM0ElMjBhYnNvbHV0ZSUzQiUyMGRpc3BsYXklM0ElMjBibG9jayUzQiUyMHRvcCUzQSUyMDQxMXB4JTNCJTIwbGVmdCUzQSUyMDEyMDBweCUzQiUyMHdpZHRoJTNBJTIwMTU2cHglM0IlMjBoZWlnaHQlM0ElMjA5NnB4JTNCJTIwY3Vyc29yJTNBJTIwbW92ZSUzQiUyMHotaW5kZXglM0ElMjAxMDAxJTNCJTIyJTNFJTNDcCUyMHBvc2l0aW9uYWJsZSUzRCUyMnRydWUlMjIlM0UlM0NzcGFuJTIwc3R5bGUlM0QlMjJjb2xvciUzQXJnYmEoMCUyQzIxNCUyQzI0OSUyQzEpJTNCJTIyJTNFQXJlYSUyMDMlM0MlMkZzcGFuJTNFJTNDJTJGcCUzRSUzQyUyRmRpdiUzRQ==</data>
+      </textobject>
+      <textobject id="5" name="txt 19" type="text">
+        <data>JTNDZGl2JTIwaWQlM0QlMjJjdXN0b21UZXh0NSUyMiUyMGNsYXNzJTNEJTIyY3VzdG9tU2hhcGUlMjBjdXN0b21UZXh0JTIwY29udGV4dC1tZW51JTIwY2stY29udGVudCUyMGp0ay1kcmFnZ2FibGUlMjB1aS1zZWxlY3RlZSUyMGRyYWdzdG9wcGVkJTIyJTIwZGF0YS1wYXRoJTNEJTIyNSUyMiUyMHN0eWxlJTNEJTIycG9zaXRpb24lM0ElMjBhYnNvbHV0ZSUzQiUyMGRpc3BsYXklM0ElMjBibG9jayUzQiUyMHRvcCUzQSUyMDkzcHglM0IlMjBsZWZ0JTNBJTIwNjk2cHglM0IlMjB3aWR0aCUzQSUyMDE2OXB4JTNCJTIwaGVpZ2h0JTNBJTIwNjJweCUzQiUyMGN1cnNvciUzQSUyMG1vdmUlM0IlMjB6LWluZGV4JTNBJTIwMTAwMSUzQiUyMiUzRSUzQ3AlMjBwb3NpdGlvbmFibGUlM0QlMjJ0cnVlJTIyJTNFJTNDc3BhbiUyMHN0eWxlJTNEJTIyYmFja2dyb3VuZC1jb2xvciUzQXJnYmEoMTMlMkMyMjklMkMxNDIlMkMxKSUzQiUyMiUzRTE5Mi4xNjguNC4wJTNDJTJGc3BhbiUzRSUzQyUyRnAlM0UlM0MlMkZkaXYlM0U=</data>
+      </textobject>
+      <textobject id="6" name="txt 20" type="text">
+        <data>JTNDZGl2JTIwaWQlM0QlMjJjdXN0b21UZXh0NiUyMiUyMGNsYXNzJTNEJTIyY3VzdG9tU2hhcGUlMjBjdXN0b21UZXh0JTIwY29udGV4dC1tZW51JTIwY2stY29udGVudCUyMGp0ay1kcmFnZ2FibGUlMjB1aS1zZWxlY3RlZSUyMGRyYWdzdG9wcGVkJTIyJTIwZGF0YS1wYXRoJTNEJTIyNiUyMiUyMHN0eWxlJTNEJTIycG9zaXRpb24lM0ElMjBhYnNvbHV0ZSUzQiUyMGRpc3BsYXklM0ElMjBibG9jayUzQiUyMHRvcCUzQSUyMDQxN3B4JTNCJTIwbGVmdCUzQSUyMDIyNXB4JTNCJTIwd2lkdGglM0ElMjAxMTBweCUzQiUyMGhlaWdodCUzQSUyMDkycHglM0IlMjBjdXJzb3IlM0ElMjBtb3ZlJTNCJTIwei1pbmRleCUzQSUyMDEwMDElM0IlMjIlM0UlM0NwJTIwcG9zaXRpb25hYmxlJTNEJTIydHJ1ZSUyMiUzRSUzQ3NwYW4lMjBzdHlsZSUzRCUyMmJhY2tncm91bmQtY29sb3IlM0FyZ2JhKDE3JTJDMjM2JTJDMTQ4JTJDMSklM0IlMjIlM0UxOTIuMTY4LjQuMTYlM0MlMkZzcGFuJTNFJTNDJTJGcCUzRSUzQyUyRmRpdiUzRQ==</data>
+      </textobject>
+      <textobject id="7" name="txt 21" type="text">
+        <data>JTNDZGl2JTIwaWQlM0QlMjJjdXN0b21UZXh0NyUyMiUyMGNsYXNzJTNEJTIyY3VzdG9tU2hhcGUlMjBjdXN0b21UZXh0JTIwY29udGV4dC1tZW51JTIwY2stY29udGVudCUyMGp0ay1kcmFnZ2FibGUlMjBkcmFnc3RvcHBlZCUyMiUyMGRhdGEtcGF0aCUzRCUyMjclMjIlMjBzdHlsZSUzRCUyMnBvc2l0aW9uJTNBJTIwYWJzb2x1dGUlM0IlMjBkaXNwbGF5JTNBJTIwYmxvY2slM0IlMjB0b3AlM0ElMjA0NTlweCUzQiUyMGxlZnQlM0ElMjAxMjE1cHglM0IlMjB3aWR0aCUzQSUyMDMwMHB4JTNCJTIwaGVpZ2h0JTNBJTIwMTAwcHglM0IlMjBjdXJzb3IlM0ElMjBtb3ZlJTNCJTIwei1pbmRleCUzQSUyMDEwMDElM0IlMjIlM0UlM0NwJTIwcG9zaXRpb25hYmxlJTNEJTIydHJ1ZSUyMiUzRSUzQ3NwYW4lMjBzdHlsZSUzRCUyMmJhY2tncm91bmQtY29sb3IlM0FyZ2JhKDM4JTJDJTIwMjI5JTJDJTIwMTUyJTJDJTIwMSklM0IlMjIlM0UxOTIuMTY4LjQuMzIlM0MlMkZzcGFuJTNFJTNDJTJGcCUzRSUzQyUyRmRpdiUzRQ==</data>
+      </textobject>
+      <textobject id="8" name="txt 16" type="text">
+        <data>JTNDZGl2JTIwaWQlM0QlMjJjdXN0b21UZXh0OCUyMiUyMGNsYXNzJTNEJTIyY3VzdG9tU2hhcGUlMjBjdXN0b21UZXh0JTIwY29udGV4dC1tZW51JTIwY2stY29udGVudCUyMGp0ay1kcmFnZ2FibGUlMjB1aS1zZWxlY3RlZSUyMiUyMGRhdGEtcGF0aCUzRCUyMjglMjIlMjBzdHlsZSUzRCUyMnBvc2l0aW9uJTNBJTIwYWJzb2x1dGUlM0IlMjBkaXNwbGF5JTNBJTIwYmxvY2slM0IlMjB0b3AlM0ElMjAzOTlweCUzQiUyMGxlZnQlM0ElMjA2MzZweCUzQiUyMHdpZHRoJTNBJTIwMjk2cHglM0IlMjBoZWlnaHQlM0ElMjA1NnB4JTNCJTIwY3Vyc29yJTNBJTIwbW92ZSUzQiUyMHotaW5kZXglM0ElMjAxMDAxJTNCJTIyJTNFJTNDcCUyMHBvc2l0aW9uYWJsZSUzRCUyMnRydWUlMjIlM0UlM0NzcGFuJTIwc3R5bGUlM0QlMjJiYWNrZ3JvdW5kLWNvbG9yJTNBcmdiYSgyMSUyQzIzMCUyQzE0NiUyQzEpJTNCJTIyJTNFMTkyLjE2OC40LjQ4JTNDJTJGc3BhbiUzRSUzQyUyRnAlM0UlM0MlMkZkaXYlM0U=</data>
+      </textobject>
+      <textobject id="9" name="txt 17" type="text">
+        <data>JTNDZGl2JTIwaWQlM0QlMjJjdXN0b21UZXh0OSUyMiUyMGNsYXNzJTNEJTIyY3VzdG9tU2hhcGUlMjBjdXN0b21UZXh0JTIwY29udGV4dC1tZW51JTIwY2stY29udGVudCUyMGp0ay1kcmFnZ2FibGUlMjBkcmFnc3RvcHBlZCUyMiUyMGRhdGEtcGF0aCUzRCUyMjklMjIlMjBzdHlsZSUzRCUyMnBvc2l0aW9uJTNBJTIwYWJzb2x1dGUlM0IlMjBkaXNwbGF5JTNBJTIwYmxvY2slM0IlMjB0b3AlM0ElMjAyMzFweCUzQiUyMGxlZnQlM0ElMjA5NTdweCUzQiUyMHdpZHRoJTNBJTIwMTIwcHglM0IlMjBoZWlnaHQlM0ElMjAzOHB4JTNCJTIwY3Vyc29yJTNBJTIwbW92ZSUzQiUyMHotaW5kZXglM0ElMjAxMDAxJTNCJTIyJTNFJTNDcCUyMHBvc2l0aW9uYWJsZSUzRCUyMnRydWUlMjIlM0UlM0NzcGFuJTIwc3R5bGUlM0QlMjJjb2xvciUzQXJnYmEoMTglMkMyMCUyQzE5JTJDMSklM0JiYWNrZ3JvdW5kLWNvbG9yJTNBcmdiYSgxNCUyQzIzNyUyQzE0JTJDMSklM0IlMjIlM0UxOTIuMTY4LjQuODAlM0MlMkZzcGFuJTNFJTNDJTJGcCUzRSUzQyUyRmRpdiUzRQ==</data>
+      </textobject>
+      <textobject id="10" name="txt 18" type="text">
+        <data>JTNDZGl2JTIwaWQlM0QlMjJjdXN0b21UZXh0MTAlMjIlMjBjbGFzcyUzRCUyMmN1c3RvbVNoYXBlJTIwY3VzdG9tVGV4dCUyMGNvbnRleHQtbWVudSUyMGNrLWNvbnRlbnQlMjBqdGstZHJhZ2dhYmxlJTIwdWktc2VsZWN0ZWUlMjBkcmFnc3RvcHBlZCUyMiUyMGRhdGEtcGF0aCUzRCUyMjEwJTIyJTIwc3R5bGUlM0QlMjJwb3NpdGlvbiUzQSUyMGFic29sdXRlJTNCJTIwZGlzcGxheSUzQSUyMGJsb2NrJTNCJTIwdG9wJTNBJTIwMjQzcHglM0IlMjBsZWZ0JTNBJTIwNDIwcHglM0IlMjB3aWR0aCUzQSUyMDExNHB4JTNCJTIwaGVpZ2h0JTNBJTIwNDBweCUzQiUyMGN1cnNvciUzQSUyMG1vdmUlM0IlMjB6LWluZGV4JTNBJTIwMTAwMSUzQiUyMiUzRSUzQ3AlMjBwb3NpdGlvbmFibGUlM0QlMjJ0cnVlJTIyJTNFJTNDc3BhbiUyMHN0eWxlJTNEJTIyYmFja2dyb3VuZC1jb2xvciUzQXJnYmEoMjclMkMlMjAyNDklMkMlMjAyNyUyQyUyMDEpJTNCJTIyJTNFMTkyLjE2OC40Ljk2JTNDJTJGc3BhbiUzRSUzQyUyRnAlM0UlM0MlMkZkaXYlM0U=</data>
+      </textobject>
+      <textobject id="11" name="txt 19" type="text">
+        <data>JTNDZGl2JTIwaWQlM0QlMjJjdXN0b21UZXh0MTElMjIlMjBjbGFzcyUzRCUyMmN1c3RvbVNoYXBlJTIwY3VzdG9tVGV4dCUyMGNvbnRleHQtbWVudSUyMGNrLWNvbnRlbnQlMjBqdGstZHJhZ2dhYmxlJTIwdWktc2VsZWN0ZWUlMjBkcmFnc3RvcHBlZCUyMiUyMGRhdGEtcGF0aCUzRCUyMjExJTIyJTIwc3R5bGUlM0QlMjJwb3NpdGlvbiUzQSUyMGFic29sdXRlJTNCJTIwZGlzcGxheSUzQSUyMGJsb2NrJTNCJTIwdG9wJTNBJTIwNTYxcHglM0IlMjBsZWZ0JTNBJTIwNzY4cHglM0IlMjB3aWR0aCUzQSUyMDMwMHB4JTNCJTIwaGVpZ2h0JTNBJTIwMTAwcHglM0IlMjBjdXJzb3IlM0ElMjBtb3ZlJTNCJTIwei1pbmRleCUzQSUyMDEwMDElM0IlMjIlM0UlM0NwJTIwcG9zaXRpb25hYmxlJTNEJTIydHJ1ZSUyMiUzRSUzQ3NwYW4lMjBzdHlsZSUzRCUyMmNvbG9yJTNBcmdiYSgxNiUyQyUyMDI0NCUyQyUyMDI4JTJDJTIwMSklM0IlMjIlM0UxOTIuMTY4LjQuMTEyJTNDJTJGc3BhbiUzRSUzQyUyRnAlM0UlM0MlMkZkaXYlM0U=</data>
+      </textobject>
+      <textobject id="12" name="txt 20" type="text">
+        <data>JTNDZGl2JTIwaWQlM0QlMjJjdXN0b21UZXh0MTIlMjIlMjBjbGFzcyUzRCUyMmN1c3RvbVNoYXBlJTIwY3VzdG9tVGV4dCUyMGNvbnRleHQtbWVudSUyMGNrLWNvbnRlbnQlMjBqdGstZHJhZ2dhYmxlJTIwZHJhZ3N0b3BwZWQlMjIlMjBkYXRhLXBhdGglM0QlMjIxMiUyMiUyMHN0eWxlJTNEJTIycG9zaXRpb24lM0ElMjBhYnNvbHV0ZSUzQiUyMGRpc3BsYXklM0ElMjBibG9jayUzQiUyMHRvcCUzQSUyMDIxOXB4JTNCJTIwbGVmdCUzQSUyMDU3OXB4JTNCJTIwd2lkdGglM0ElMjAxMDlweCUzQiUyMGhlaWdodCUzQSUyMDU1cHglM0IlMjBjdXJzb3IlM0ElMjBtb3ZlJTNCJTIwei1pbmRleCUzQSUyMDEwMDElM0IlMjIlM0UlM0NwJTIwcG9zaXRpb25hYmxlJTNEJTIydHJ1ZSUyMiUzRSUzQ3NwYW4lMjBzdHlsZSUzRCUyMmNvbG9yJTNBcmdiYSgyOSUyQyUyMDIzMCUyQyUyMDQwJTJDJTIwMSklM0IlMjIlM0UxOTIuMTY5LjQuMTI4JTNDJTJGc3BhbiUzRSUzQyUyRnAlM0UlM0MlMkZkaXYlM0U=</data>
+      </textobject>
+      <textobject id="13" name="txt 21" type="text">
+        <data>JTNDZGl2JTIwaWQlM0QlMjJjdXN0b21UZXh0MTMlMjIlMjBjbGFzcyUzRCUyMmN1c3RvbVNoYXBlJTIwY3VzdG9tVGV4dCUyMGNvbnRleHQtbWVudSUyMGNrLWNvbnRlbnQlMjBqdGstZHJhZ2dhYmxlJTIwZHJhZ3N0b3BwZWQlMjIlMjBkYXRhLXBhdGglM0QlMjIxMyUyMiUyMHN0eWxlJTNEJTIycG9zaXRpb24lM0ElMjBhYnNvbHV0ZSUzQiUyMGRpc3BsYXklM0ElMjBibG9jayUzQiUyMHRvcCUzQSUyMDIyNXB4JTNCJTIwbGVmdCUzQSUyMDc4OXB4JTNCJTIwd2lkdGglM0ElMjAxMjdweCUzQiUyMGhlaWdodCUzQSUyMDQ5cHglM0IlMjBjdXJzb3IlM0ElMjBtb3ZlJTNCJTIwei1pbmRleCUzQSUyMDEwMDElM0IlMjIlM0UlM0NwJTIwcG9zaXRpb25hYmxlJTNEJTIydHJ1ZSUyMiUzRSUzQ3NwYW4lMjBzdHlsZSUzRCUyMmNvbG9yJTNBcmdiYSgxOCUyQyUyMDIzNCUyQyUyMDI5JTJDJTIwMSklM0IlMjIlM0UxOTIuMTY4LjQuMTQ0JTNDJTJGc3BhbiUzRSUzQyUyRnAlM0UlM0MlMkZkaXYlM0U=</data>
+      </textobject>
+    </textobjects>
+    <lineobjects>
+      <lineobject id="1749535246809223" width="3" linestyle="Bezier" paintstyle="dotdash" color="#0066aa" label="" endsym="" startsym="" x1="723" x2="879" y1="315" y2="111" linecfg="{&quot;curviness&quot;:185}"/>
+      <lineobject id="1749535429815881" width="3" linestyle="Bezier" paintstyle="dotdash" color="#0066aa" label="" endsym="" startsym="" x1="564" x2="723" y1="99" y2="321" linecfg="{&quot;curviness&quot;:185}"/>
+      <lineobject id="1749535647271773" width="3" linestyle="Bezier" paintstyle="dotdash" color="#0066aa" label="" endsym="" startsym="" x1="549" x2="387" y1="117" y2="444" linecfg="{&quot;curviness&quot;:185}"/>
+      <lineobject id="1749535681730319" width="3" linestyle="Bezier" paintstyle="dotdash" color="#0066aa" label="" endsym="" startsym="" x1="885" x2="1059" y1="111" y2="435" linecfg="{&quot;curviness&quot;:185}"/>
+    </lineobjects>
+  </objects>
+  <objects/>
+</lab>
